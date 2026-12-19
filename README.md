@@ -1,49 +1,83 @@
-<img src="Gear5.gif" width="325px" align="right">
+<div align="center">
 
-#### Fala tu, eu sou Nathan Miguel!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=Nathan%20Miguel&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Games%20%C2%B7%20Game%20Engines%20%C2%B7%20IA%20%C2%B7%20Sistemas&descAlignY=60&descSize=16" alt="Banner" width="100%"/>
 
-<div> 
-  <a href="https://nathan-miguel.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" target="_blank"></a>
-  <a href="https://www.youtube.com/channel/UCiiLg8_6VShZSTY669CRGgQ" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/nathan_cmiguel/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://twitter.com/NathanCmig" target="_blank"><img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/nathancmiguel" target="_blank"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<a href="https://github.com/nathancmiguel">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Fala+tu%2C+eu+sou+o+Nathan!;Escrevo+C%2B%2B+e+Rust+por+hobby+e+por+v%C3%ADcio;Aprendendo+OpenGL+pra+criar+minha+game+engine;Plugins+para+Unreal+Engine+e+bots+pro+Discord" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<a href="https://nathan-miguel.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/nathancmiguel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.youtube.com/channel/UCiiLg8_6VShZSTY669CRGgQ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://www.instagram.com/nathan_cmiguel/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://twitter.com/NathanCmig"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+
 </div>
 
-Gosto de codar jogos, game engines, IA, websites e etc.
+<br/>
 
-- Prodigio em C/C++
-- Segurança de memoria com Rust
-- Fã de inteligencia artificial
-- Aprendendo opengl para criar uma game engine
-- Criei 2 plugins incriveis para Unreal Engine
-- Criador do discord bot Bangboo
+<img src="Gear5.gif" width="300px" align="right" alt="Gif de perfil"/>
 
----
-Motores Graficos
-<div style="display: inline_block"><br>
-<img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg">
-<img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/godot/godot-original.svg">
-<img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg">
-<img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sdl/sdl-plain.svg">
+## 👋 Sobre mim
+
+Sou desenvolvedor e passo a maior parte do tempo no meio de código de baixo nível, engines e jogos. Comecei por curiosidade de entender como as coisas funcionam por dentro e nunca parei de cavar.
+
+- 🎮 Faço jogos, ferramentas e plugins, principalmente em **C/C++**
+- 🦀 Uso **Rust** quando quero segurança de memória sem abrir mão de performance
+- 🔧 Estou aprendendo **OpenGL** para construir minha própria **game engine**
+- 🧩 Criei **2 plugins para Unreal Engine**
+- 🤖 Mantenho o **Bangboo**, um bot de Discord que eu mesmo criei
+- 🧠 Sou fascinado por **inteligência artificial** e por como ela pode entrar em jogos e ferramentas
+- 🌐 De vez em quando faço sites e aplicações web com TypeScript e Node.js
+
+<br/>
+
+## 🛠️ Stack
+
+**Engines e frameworks**
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="40" alt="Unreal Engine"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="40" alt="Godot"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="Unity"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sdl/sdl-plain.svg" height="40" alt="SDL"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="40" alt="OpenGL"/>
+
+**Linguagens**
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="40" alt="Rust"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript"/>
+
+<br/>
+
+## 🚀 Em andamento
+
+| Projeto | O que é |
+|---|---|
+| 🕹️ **Game engine própria** | Engine em C++ com OpenGL, feita para aprender renderização do zero |
+| 🤖 **Bangboo** | Bot de Discord que criei e continuo atualizando |
+| 🧩 **Plugins para Unreal** | Ferramentas que publiquei para a comunidade da engine |
+
+> Troque os nomes e links da tabela pelos repositórios reais para ficar clicável.
+
+<br/>
+
+## 📊 Estatísticas
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=nathancmiguel&theme=tokyonight&show_icons=true&hide_border=true&count_private=true"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathancmiguel&theme=tokyonight&hide_border=true&layout=compact"/>
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nathancmiguel&theme=tokyonight&hide_border=true"/>
 </div>
 
----
-Linguagens
+<br/>
 
-<div style="display: inline_block"><br>
-<img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-plain.svg">
-<img align="center" alt="Rafa-Rust" height="30" width="40" img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg"/>     
-<img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-<img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-<img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-plain.svg">
-<img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-</div>
-
----
-
-<div align = "left">
-<img height = "150em" src="https://github-readme-stats.vercel.app/api?username=nathancmiguel&theme=dark&show_icons=true&hide_border=false&count_private=true"/>
-<img height = "150em" src="https://github-readme-streak-stats.herokuapp.com/?user=nathancmiguel&theme=dark&hide_border=false" />
- <img height = "150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathancmiguel&theme=dark&show_icons=true&hide_border=false&layout=compact" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt="Rodapé"/>
 </div>
