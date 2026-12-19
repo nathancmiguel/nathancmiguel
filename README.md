@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=Nathan%20Miguel&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Games%20%C2%B7%20Game%20Engines%20%C2%B7%20IA%20%C2%B7%20Sistemas&descAlignY=60&descSize=16" alt="Banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=Nathan%20Miguel&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Engenharia%20de%20Software%20%C2%B7%20Game%20Engines%20%C2%B7%20IA%20%C2%B7%20Sistemas&descAlignY=60&descSize=16" alt="Banner" width="100%"/>
 
 <a href="https://github.com/nathancmiguel">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Fala+tu%2C+eu+sou+o+Nathan!;Escrevo+C%2B%2B+e+Rust+por+hobby+e+por+v%C3%ADcio;Aprendendo+OpenGL+pra+criar+minha+game+engine;Plugins+para+Unreal+Engine+e+bots+pro+Discord" alt="Typing SVG" />
