@@ -8,11 +8,11 @@
 
 <br/><br/>
 
-<a href="https://nathan-miguel.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-8957e5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfólio"/></a>
-<a href="https://www.linkedin.com/in/nathancmiguel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
-<a href="https://www.youtube.com/channel/UCiiLg8_6VShZSTY669CRGgQ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube"/></a>
-<a href="https://www.instagram.com/nathan_cmiguel/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram"/></a>
-<a href="https://twitter.com/NathanCmig"><img src="https://img.shields.io/badge/X-ffffff?style=for-the-badge&logo=x&logoColor=black&labelColor=0d1117" alt="X"/></a>
+<a href="https://nathan-miguel.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/nathancmiguel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.youtube.com/channel/UCiiLg8_6VShZSTY669CRGgQ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://www.instagram.com/nathan_cmiguel/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://twitter.com/NathanCmig"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
 
 </div>
 
