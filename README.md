@@ -18,9 +18,9 @@
 
 <br/>
 
-<img src="Gear5.gif" width="300px" align="right" alt="Gif de perfil"/>
-
 ## 👋 Sobre mim
+
+<img src="Gear5.gif" width="300px" align="right" alt="Gif de perfil"/>
 
 Sou desenvolvedor e passo a maior parte do tempo no meio de código de baixo nível, engines e jogos. Comecei por curiosidade de entender como as coisas funcionam por dentro e nunca parei de cavar.
 
